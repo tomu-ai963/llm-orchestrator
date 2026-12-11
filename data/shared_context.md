@@ -4,7 +4,7 @@
 - フリーランスAIエンジニアを目指して独学中
 
 ## 現在の開発環境
-- OS: Android/Termux
+- OS: Android
 - 使用言語: Python
 
 ## 各LLMとの主な役割分担
