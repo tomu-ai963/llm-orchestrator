@@ -9,7 +9,7 @@ Web 版はさらに、直近の会話の要約もプロンプトに添えます�
 
 | | Web 版 | CLI 版 |
 |---|---|---|
-| 使う場所 | ブラウザ（スマホ可） | Termux などのターミナル |
+| 使う場所 | ブラウザ（スマホ可） | ターミナル |
 | 構成 | Cloudflare Worker（画面と API を同じオリジンで配信）→ 各社 API | `orchestrator.py` → 各社 API |
 | APIキーの置き場所 | Worker の secret | `config.json` |
 | 共有コンテキスト | 画面の入力欄 | `data/` 配下のファイル |
@@ -109,7 +109,7 @@ npx wrangler deploy       # 本番デプロイ（画面と Worker の両方）
 
 ### 環境
 
-- Android / Termux（他のターミナルでも可）
+- ターミナル
 - Python 3.x
 - requests
 
