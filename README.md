@@ -44,6 +44,8 @@ Web 版と CLI 版で揃えています。
 
 https://llm-council.tomu-ai.dev/
 
+Web 版は作者専用です（パスワードが必要）。使ってみたい方は CLI 版か、自分の Cloudflare アカウントへのデプロイをどうぞ。
+
 画面（`public/index.html`）は Worker が配信します（`npx wrangler deploy` で反映）。
 API と同じオリジンなので、localStorage に保存するパスワードを他のアプリと共有しません。
 公開先はこのカスタムドメインだけです（`workers.dev` の URL と、以前の GitHub Pages は止めています）。
